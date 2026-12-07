@@ -49,8 +49,11 @@ int main() {
 
     Solution solution;
     for (const auto& c : cases) {
-        report("hashMap   ", c, solution.twoSum(c.nums, c.target));
-        report("bruteForce", c, solution.twoSumBruteForce(c.nums, c.target));
+        report("bruteForce  ", c, solution.twoSumBruteForce(c.nums, c.target));
+        report("twoPassMap  ", c, solution.twoSumTwoPass(c.nums, c.target));
+        report("onePassMap  ", c, solution.twoSum(c.nums, c.target));
+        report("twoPointers ", c, solution.twoSumTwoPointers(c.nums, c.target));
+        report("binarySearch", c, solution.twoSumBinarySearch(c.nums, c.target));
     }
 
     if (failures > 0) {

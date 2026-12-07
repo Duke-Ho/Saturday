@@ -18,8 +18,11 @@ public class SolutionTest {
 
     private static void check(int[] nums, int target, int[] expected) {
         Solution s = new Solution();
-        report("hashMap   ", nums, target, expected, s.twoSum(nums, target));
-        report("bruteForce", nums, target, expected, s.twoSumBruteForce(nums, target));
+        report("bruteForce  ", nums, target, expected, s.twoSumBruteForce(nums, target));
+        report("twoPassMap  ", nums, target, expected, s.twoSumTwoPass(nums, target));
+        report("onePassMap  ", nums, target, expected, s.twoSum(nums, target));
+        report("twoPointers ", nums, target, expected, s.twoSumTwoPointers(nums, target));
+        report("binarySearch", nums, target, expected, s.twoSumBinarySearch(nums, target));
     }
 
     public static void main(String[] args) {

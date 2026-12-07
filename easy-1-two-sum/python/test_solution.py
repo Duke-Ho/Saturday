@@ -21,11 +21,20 @@ class TestTwoSum(unittest.TestCase):
             with self.subTest(nums=nums, target=target):
                 self.assertEqual(sorted(method(nums, target)), expected)
 
-    def test_hash_map(self):
-        self.check(Solution().twoSum)
-
     def test_brute_force(self):
         self.check(Solution().twoSumBruteForce)
+
+    def test_two_pass_hash_map(self):
+        self.check(Solution().twoSumTwoPass)
+
+    def test_one_pass_hash_map(self):
+        self.check(Solution().twoSum)
+
+    def test_two_pointers(self):
+        self.check(Solution().twoSumTwoPointers)
+
+    def test_binary_search(self):
+        self.check(Solution().twoSumBinarySearch)
 
 
 if __name__ == "__main__":
